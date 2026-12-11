@@ -1,0 +1,31 @@
+name,minutes,ingredients,steps
+Scrambled Eggs,10,egg;butter;milk;salt;pepper,Whisk eggs with milk salt and pepper|Melt butter in a pan|Cook eggs on low heat stirring until set
+Cheese Omelette,12,egg;cheddar cheese;butter;salt;pepper,Beat the eggs with salt and pepper|Melt butter in a pan and pour in eggs|Add cheese and fold when set
+Grilled Cheese Sandwich,10,bread;cheddar cheese;butter,Butter the outside of the bread|Put cheese between the slices|Cook in a pan until golden on both sides
+French Toast,15,bread;egg;milk;sugar;butter,Whisk egg milk and sugar|Dip bread slices in the mix|Fry in butter until golden
+Pancakes,20,flour;egg;milk;sugar;baking powder;butter,Mix flour sugar and baking powder|Whisk in egg and milk|Cook spoonfuls on a buttered pan
+Egg Fried Rice,15,rice;egg;soy sauce;green onion;vegetable oil,Heat oil in a pan|Scramble the egg and set aside|Fry rice with soy sauce then add egg and green onion
+Garlic Butter Pasta,15,pasta;butter;garlic;parmesan cheese;salt,Boil pasta in salted water|Melt butter and cook garlic|Toss pasta with garlic butter and parmesan
+Spaghetti with Tomato Sauce,25,pasta;canned tomato;garlic;olive oil;onion;salt,Boil pasta|Cook onion and garlic in olive oil|Add tomatoes and simmer 10 minutes|Mix with pasta
+Chicken Stir Fry,25,chicken breast;soy sauce;garlic;bell pepper;onion;vegetable oil;rice,Cook rice|Fry sliced chicken in oil|Add vegetables and garlic|Add soy sauce and serve over rice
+Chicken Quesadilla,15,tortilla;chicken breast;cheddar cheese;bell pepper,Cook and slice chicken|Fill tortilla with chicken pepper and cheese|Cook in a pan until cheese melts
+Bean and Cheese Burrito,10,tortilla;black bean;cheddar cheese;salsa,Warm the beans|Fill tortilla with beans cheese and salsa|Roll up and warm in a pan
+Tuna Salad Sandwich,10,canned tuna;mayonnaise;bread;celery;salt;pepper,Drain tuna|Mix tuna mayonnaise and chopped celery|Season and spread on bread
+Peanut Butter Banana Toast,5,bread;peanut butter;banana;honey,Toast the bread|Spread peanut butter|Top with sliced banana and honey
+Overnight Oats,5,oat;milk;yogurt;honey;banana,Mix oats milk and yogurt in a jar|Add honey and banana|Refrigerate overnight
+Banana Smoothie,5,banana;milk;yogurt;honey,Put everything in a blender|Blend until smooth
+Ramen Upgrade,10,instant ramen;egg;green onion;soy sauce,Cook ramen as directed|Crack in an egg in the last 2 minutes|Top with green onion and soy sauce
+Beef Tacos,20,ground beef;tortilla;onion;cheddar cheese;salsa;taco seasoning,Brown beef with onion|Add taco seasoning and a little water|Fill tortillas and top with cheese and salsa
+Chili,45,ground beef;kidney bean;canned tomato;onion;chili powder;garlic,Brown beef with onion and garlic|Add beans tomatoes and chili powder|Simmer 30 minutes
+Baked Potato,60,potato;butter;sour cream;cheddar cheese;salt,Bake potato at 400F for 50 minutes|Split open|Top with butter sour cream and cheese
+Mashed Potatoes,30,potato;butter;milk;salt;pepper,Boil peeled potatoes until soft|Drain and mash with butter and milk|Season to taste
+Roasted Vegetables,35,potato;carrot;broccoli;olive oil;salt;pepper,Chop vegetables|Toss with olive oil salt and pepper|Roast at 425F for 30 minutes
+Greek Salad,10,cucumber;tomato;red onion;feta cheese;olive oil;olive,Chop vegetables|Add feta and olives|Dress with olive oil
+Caprese Salad,10,tomato;mozzarella cheese;basil;olive oil;salt,Slice tomato and mozzarella|Layer with basil|Drizzle with olive oil and salt
+Chicken Caesar Wrap,15,tortilla;chicken breast;lettuce;caesar dressing;parmesan cheese,Cook and slice chicken|Toss lettuce with dressing and parmesan|Wrap everything in a tortilla
+Lemon Garlic Chicken,30,chicken breast;lemon juice;garlic;olive oil;salt;pepper,Season chicken|Cook in olive oil 6 minutes per side|Add garlic and lemon juice and cook 1 more minute
+Tomato Soup,30,canned tomato;onion;garlic;butter;heavy cream;salt,Cook onion and garlic in butter|Add tomatoes and simmer 15 minutes|Blend and stir in cream
+Mac and Cheese,25,pasta;cheddar cheese;milk;butter;flour,Boil pasta|Melt butter and stir in flour|Whisk in milk then cheese|Mix with pasta
+Fried Rice with Vegetables,20,rice;carrot;pea;egg;soy sauce;vegetable oil,Heat oil and cook carrots and peas|Push aside and scramble egg|Add rice and soy sauce and stir fry
+Avocado Toast,5,bread;avocado;lemon juice;salt;pepper,Toast the bread|Mash avocado with lemon juice salt and pepper|Spread on toast
+Shakshuka,30,egg;canned tomato;onion;bell pepper;garlic;olive oil;paprika,Cook onion pepper and garlic in oil|Add tomatoes and paprika and simmer|Make wells and crack in eggs|Cover and cook until eggs set
